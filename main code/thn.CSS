@@ -1,0 +1,21 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+#B90{
+    margin: 40px;
+    padding: 10px;
+    color: rgb(93, 47, 47);
+    background-color:rgb(203, 255, 255);
+    height: 700px;
+    width: 900px;
+    border: 10px solid black;
+    border-bottom-left-radius: 15px;
+    border-top-right-radius: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-weight: bolder;
+    font-size: xx-large;
+    text-transform: capitalize;
+}
